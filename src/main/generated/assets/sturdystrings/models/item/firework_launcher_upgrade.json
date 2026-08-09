@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sturdystrings:item/firework_launcher_upgrade"
+  }
+}
